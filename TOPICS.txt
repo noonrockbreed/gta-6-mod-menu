@@ -1,0 +1,15 @@
+gta-6
+gta-6-windows
+gta-6-offline
+gta-6-tool
+gta-6-save-editor
+gta-6-config-editor
+gta-6-profile-manager
+gta-6-mod-menu
+gta-6-mod-menu-windows
+gta-6-mode
+gta-6-vehicle-spawner
+gta-6-money-editor
+gta-6-offline-only
+gta-6-saved-profiles
+gta-6-quick-restore
